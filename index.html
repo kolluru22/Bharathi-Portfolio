@@ -1,0 +1,320 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Kolluru Bharathi | AI Portfolio</title>
+
+<link rel="stylesheet" href="style.css">
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+
+<!-- AOS Animation -->
+<link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+
+
+</head>
+
+<body>
+<div class="cursor"></div>
+<div id="particles-js"></div>
+
+<!-- NAV -->
+<nav>
+    <h2>Bharathi</h2>
+
+    <div class="nav-right">
+        <a href="#about">About</a>
+        <a href="#projects">Projects</a>
+        <a href="#contact">Contact</a>
+        <button id="themeToggle" class="toggle-btn">🌙</button>
+    </div>
+</nav>
+
+<!-- HERO -->
+<section class="hero">
+    <h1>Hello, I'm <span>Kolluru Bharathi</span></h1>
+
+    <div class="typing" id="typing"></div>
+
+    <div class="hero-buttons">
+        <a href="resume.pdf" download class="btn primary">Download Resume</a>
+        <a href="#contact" class="btn secondary">Contact Me</a>
+    </div>
+</section>
+
+<!-- ABOUT -->
+<section id="about" data-aos="fade-up">
+    <h2>About Me</h2>
+    <div class="card">
+        <p>
+        I am currently pursuing my M.Tech in Robotics and Artificial Intelligence, with a strong academic foundation in Computer Science and specialization in AI & Machine Learning from my B.Tech. 
+
+        My interest lies in building intelligent systems that can solve real-world problems, especially in domains like healthcare, automation, and computer vision. I have worked on multiple projects such as heart disease prediction, brain stroke prediction, skin cancer detection, and a gesture-to-text system for sign language interpretation using deep learning.
+
+        Through these projects, I have gained hands-on experience in machine learning, deep learning, and data-driven problem solving. I enjoy exploring how AI can be applied to create meaningful and impactful solutions.
+
+        I am continuously learning new technologies, improving my technical skills, and looking for opportunities where I can contribute, learn, and grow as an AI and Robotics Engineer.
+        </p>
+    </div>
+</section>
+
+<section id="skills">
+    <h2>Tech Stack</h2>
+
+    <div class="skills-group">
+
+        <h3>🤖 AI / ML</h3>
+        <div class="skills-tags">
+            <span>🧠 Machine Learning</span>
+            <span>🤖 Deep Learning</span>
+            <span>👁️ Computer Vision</span>
+            <span>📊 Data Analysis</span>
+        </div>
+
+        <h3>💻 Programming</h3>
+        <div class="skills-tags">
+            <span>🐍 Python</span>
+            <span>☕ Java</span>
+            <span>⚙️ C++</span>
+        </div>
+
+        <h3>🌐 Web</h3>
+        <div class="skills-tags">
+            <span>🌐 HTML</span>
+            <span>🎨 CSS</span>
+            <span>⚡ JavaScript</span>
+        </div>
+
+        <h3>🛠️ Tools</h3>
+        <div class="skills-tags">
+            <span> Git </span>
+            <span> MatLab </span>
+        </div>
+
+    </div>
+</section>
+
+<!-- PROJECTS -->
+<section id="projects" data-aos="fade-up">
+    <h2>Projects</h2>
+    <div class="grid">
+
+        <div class="card">
+            <h3>Gesture to Text (Sign Language AI)</h3>
+
+            <p class="desc">
+                Converts hand gestures into text using deep learning to assist communication.
+            </p>
+
+            <div class="meta">
+                <p><span>Tech:</span> Python, Deep Learning, Computer Vision</p>
+                <p><span>Focus:</span> Gesture recognition, image processing</p>
+                <p><span>Learned:</span> Training models, improving accuracy</p>
+            </div>
+
+            <span class="tag">AI Project</span>
+        </div>
+
+    <!-- Skin Cancer -->
+    <div class="card">
+        <h3>Skin Cancer Detection</h3>
+
+        <p class="desc">
+            Detects skin cancer from images using deep learning for early diagnosis support.
+        </p>
+
+        <div class="meta">
+            <p><span>Tech:</span> Python, CNN, Deep Learning</p>
+            <p><span>Focus:</span> Image classification, medical data</p>
+            <p><span>Learned:</span> Building CNN models, handling datasets</p>
+        </div>
+
+        <span class="tag">AI Project</span>
+    </div>
+
+    <!-- Brain Stroke -->
+    <div class="card">
+        <h3>Brain Stroke Prediction</h3>
+
+        <p class="desc">
+            Predicts the risk of brain stroke using patient health data and ML models.
+        </p>
+
+        <div class="meta">
+            <p><span>Tech:</span> Python, Machine Learning</p>
+            <p><span>Focus:</span> Predictive modeling, data preprocessing</p>
+            <p><span>Learned:</span> Feature selection, model evaluation</p>
+        </div>
+
+        <span class="tag">AI Project</span>
+    </div>
+
+    <!-- Heart Disease -->
+    <div class="card">
+        <h3>Heart Disease Prediction</h3>
+
+        <p class="desc">
+            Identifies the risk of heart disease using medical data and ML techniques.
+        </p>
+
+        <div class="meta">
+            <p><span>Tech:</span> Python, Machine Learning</p>
+            <p><span>Focus:</span> Health data analysis, classification</p>
+            <p><span>Learned:</span> Data preprocessing, model training</p>
+        </div>
+
+        <span class="tag">AI Project</span>
+    </div>
+
+    <!-- Hydro AI -->
+    <div class="card">
+        <h3>Hydro Power Plant Design (AI)</h3>
+
+        <p class="desc">
+            Uses AI concepts to assist in design and optimization of hydro power systems.
+        </p>
+
+        <div class="meta">
+            <p><span>Tech:</span> AI Concepts, Optimization</p>
+            <p><span>Focus:</span> Intelligent design, system efficiency</p>
+            <p><span>Learned:</span> Applying AI in engineering problems</p>
+        </div>
+
+        <span class="tag">AI Project</span>
+    </div>
+
+    <!-- Hospital -->
+    <div class="card">
+        <h3>Hospital Management System</h3>
+
+        <p class="desc">
+            Full-stack system to manage patient records, appointments, and operations.
+        </p>
+
+        <div class="meta">
+            <p><span>Tech:</span> Java, Full Stack, Database</p>
+            <p><span>Focus:</span> CRUD operations, data handling</p>
+            <p><span>Learned:</span> Backend logic, database integration</p>
+        </div>
+
+        <span class="tag">Web Project</span>
+    </div>
+
+    <!-- Movie App -->
+    <div class="card">
+        <h3>Movie Search Application</h3>
+
+        <p class="desc">
+            Fetches and displays movie data dynamically using Salesforce components.
+        </p>
+
+        <div class="meta">
+            <p><span>Tech:</span> Salesforce, LWC</p>
+            <p><span>Focus:</span> UI development, API integration</p>
+            <p><span>Learned:</span> Component-based development</p>
+        </div>
+
+        <span class="tag">App Project</span>
+    </div>
+
+</div>
+
+</section>
+
+<!-- CONTACT -->
+<section id="contact" data-aos="fade-up">
+    <h2>Contact</h2>
+    <div class="card">
+        <p>Email: kollurubharathi81@gmail.com</p>
+        <p>Linkedin: https://www.linkedin.com/in/kolluru-bharathi-185758251/</p>
+    </div>
+</section>
+
+<footer>
+    <p>© 2026 Kolluru Bharathi</p>
+</footer>
+
+<!-- JS -->
+
+<script src="https://cdn.jsdelivr.net/npm/particles.js"></script>
+<script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+
+<script>
+AOS.init();
+
+/* Typing Effect */
+const text = ["AI Enthusiast", "ML Developer", "Robotics Engineer"];
+let i = 0, j = 0, current = "", isDeleting = false;
+
+function type() {
+    if (i < text.length) {
+        if (!isDeleting && j <= text[i].length) {
+            current = text[i].substring(0, j++);
+        } else if (isDeleting && j >= 0) {
+            current = text[i].substring(0, j--);
+        }
+
+        document.getElementById("typing").innerHTML = current;
+
+        if (j == text[i].length) isDeleting = true;
+        if (j == 0) {
+            isDeleting = false;
+            i++;
+        }
+    } else {
+        i = 0;
+    }
+    setTimeout(type, 100);
+}
+
+type();
+
+/* Particles */
+particlesJS("particles-js", {
+  particles: {
+    number: { value: 80 },
+    color: { value: "#22c55e" },
+    size: { value: 3 },
+    move: { speed: 2 }
+  }
+});
+</script>
+
+<script>
+const toggle = document.getElementById("themeToggle");
+
+toggle.onclick = () => {
+    document.body.classList.toggle("light");
+};
+</script>
+
+<script>
+const cursor = document.querySelector(".cursor");
+
+document.addEventListener("mousemove", e => {
+    cursor.style.top = e.clientY + "px";
+    cursor.style.left = e.clientX + "px";
+});
+
+document.querySelectorAll("a, button").forEach(el => {
+    el.addEventListener("mouseenter", () => {
+        cursor.style.transform = "scale(2)";
+    });
+    el.addEventListener("mouseleave", () => {
+        cursor.style.transform = "scale(1)";
+    });
+});
+</script>
+
+<script>
+function openModal() {
+    document.getElementById("modal").style.display = "flex";
+}
+
+document.getElementById("close").onclick = function() {
+    document.getElementById("modal").style.display = "none";
+}
+</script>
+</body>
+</html>
